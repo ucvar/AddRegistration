@@ -1,0 +1,75 @@
+# Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+[Tt]emp/
+TestResults/
+*.log
+
+# Visual Studio cache and temp files
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.dbmdl
+*.bak
+*.pidb
+*.svclog
+*.ide
+*.pdb
+*.opendb
+*.psess
+*.vsp
+*.vspx
+*.vspscc
+
+# Visual Studio generated files
+*.db
+*.mdf
+*.ldf
+*.ndf
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+*.nuspec
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Windows / WPF artifacts
+*.exe
+*.dll
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.appinstaller
+
+# Configuration
+appsettings.*.json
+launchSettings.json
+
+# Rider / JetBrains
+.idea/
+*.iml
+out/
+
+# Others
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+*.rej
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# Publish output
+publish/
